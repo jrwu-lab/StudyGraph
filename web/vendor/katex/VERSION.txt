@@ -1,0 +1,3 @@
+0.19.6
+https://registry.npmjs.org/katex/-/katex-0.19.6.tgz
+sha512-qGzJuAhb7s45cptNaUWwvDN2gPbsYpCcC5TfJDQGtPPCu4JJAAu15ajiBQUGbSODpgu1ZjDDPJoUEVtAONPdCw==

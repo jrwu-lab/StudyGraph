@@ -1,0 +1,25 @@
+.side .plan{padding:12px;gap:0;flex:none;overflow:hidden}
+.plan .plan-toggle{flex:1;min-width:0;justify-content:flex-start;gap:4px;white-space:nowrap;font-size:14px}
+.plan .plan-toggle small{margin-left:auto;font-size:12px;font-variant-numeric:tabular-nums}
+.plan .plan-toggle .ico{height:15px;width:15px;transition:transform .16s}
+.plan .plan-toggle[aria-expanded=true] .ico{transform:rotate(90deg)}
+.plan #plan-body{min-width:0}
+.plan .bar{margin:10px 0 8px}
+.mini-scroll{overflow:auto;max-height:clamp(155px,28vh,310px);scrollbar-width:thin;overscroll-behavior:contain}
+.mini-day>small{display:block;font-size:11px;line-height:1.7;color:#627092;margin:5px 0 3px}
+.mini-day+.mini-day{margin-top:7px;border-top:1px solid #ebedf5;padding-top:4px}
+.plan #plan-body>.link{margin-top:9px;font-size:12px}
+.task-row{min-width:0;max-width:100%;gap:8px}
+.task-row .fill{justify-content:flex-start;min-width:0;text-align:left}
+.task-row .task-name{overflow-wrap:anywhere;display:block;white-space:normal;line-height:1.45}
+.plan .task-row{padding:3px 0;align-items:flex-start}
+.plan .task-row .fill{padding:0 3px;font-size:12.5px}
+.plan .task-row input{flex:none;margin-top:2px}
+.plan .task-row .task-name{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.task-row.jumped{outline:2px solid #b3c0ff;background:#f3f5ff;border-radius:10px}
+.screen .grid>.panel .task-row .fill{flex:1;justify-content:flex-start}
+.guide .related-info{font-size:12px;margin:0 0 12px;color:#697791}
+.matches .matchrow .reason{color:#4c57c1;font-size:12px}
+.guide .matchrow .reason{overflow-wrap:anywhere}
+.guide .matchrow small{min-width:0}
+@media(max-width:1180px){.side .plan{padding:10px}.plan .plan-toggle{font-size:13px}}

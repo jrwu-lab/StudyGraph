@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer"><title>研知 StudyGraph · 检索实验室</title>
+<link rel="icon" href="icon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><nav><a href="#intro" class="brand"><img src="icon.svg" width="35" alt="">研知 <span>StudyGraph</span></a><a href="#movie">观看录屏 ↗</a><a href="https://github.com/jrwu-lab/StudyGraph">GitHub ↗</a></nav></header>
+<main id="intro">
+<section class="lead">
+<div><small>STUDYGRAPH　 /　 检索实验室</small>
+<h1>题里没写定理名，<br>还能<span>找到它吗？</span></h1>
+<p>用同一组题目，对照三种检索方式。点开答案，看看命中的是题干、解答，还是推断出的考点。</p></div>
+<aside><b>20</b> 条查询　 ·　 <b>4</b> 份笔记<p>匿名体验 · 本地回放</p>来自真实索引的预计算结果，无需登录。<br>本页不上传内容，也不调用模型。</aside>
+</section>
+<section class="lab">
+<div class="choose"><label for="q">选择查询</label><select id="q"></select><button id="next">下一条 →</button></div>
+<div id="shortcuts"></div>
+<div class="grid">
+<article><div id="context"></div><h2 id="title"></h2>
+<p id="stem"></p><details id="solution"><summary>查看解答</summary><p id="answer"></p></details>
+<div id="reason"></div><div class="row"><button id="wrong"></button><button id="queue"></button></div>
+<div id="saved" hidden></div></article>
+<div class="panel"><h3>知识网络 <span>点击节点切换内容</span></h3>
+<div id="map"><svg viewBox="0 0 300 200" preserveAspectRatio="none" aria-hidden="true"><path d="M150 36V164M55 100H245"/></svg><div id="nodes"></div></div>
+<h3>目标题排名 <span>按学习单元去重</span></h3><div id="ranks"></div><p id="detail"></p></div>
+</div></section>
+<section id="movie"><small>PRODUCT TOUR　 /　 00′58″</small><h2>看一次完整的复习过程</h2>
+<video preload="metadata" controls playsinline poster="media/workspace.png" aria-label="研知实机录屏，内嵌中文字幕，无声音" src="media/walkthrough.mp4"></video>
+<div class="times"><button data-t="2.6">导入资料</button><button data-t="8">隐含考点</button><button data-t="20.5">拖动网络</button><button data-t="27.1">加入计划</button><button data-t="36.8">查找题干</button><button data-t="51.2">证据不足</button></div></section>
+<footer>研知 StudyGraph　 /　示例错题仅在本页内存中保留，刷新即可清空。<a href="#intro">回到顶部 ↑</a></footer>
+</main><script src="data.js"></script><script src="demo.js"></script>
+</body></html>

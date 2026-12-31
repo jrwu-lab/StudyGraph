@@ -1,0 +1,52 @@
+.detail .answer{
+ background:white;color:#24324a;border:1px solid #dfe4ee;box-shadow:0 4px 18px #1d345107;
+ border-radius:16px;padding:0;white-space:normal;min-width:0;overflow-wrap:anywhere;
+ scroll-margin-top:16px;--pad:clamp(16px,2.1vw,30px)
+}
+.response-bar,.response-info,.response-info b,.response-tools{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.response-bar{justify-content:space-between;border-bottom:1px solid #e9edf6;background:#f7f9fe;border-radius:16px 16px 0 0;padding:12px var(--pad)}
+.response-info b{color:#4749c9;gap:6px;font-size:14px}
+.response-info small{font-size:12px;color:#626f83}
+.response-tools{gap:3px;margin-left:auto}
+.response-tools button{font-size:13px;padding:4px 8px;color:#435580}
+.answer-body{font-size:16px;line-height:1.9;letter-spacing:.005em;padding:22px var(--pad) 26px;min-width:0}
+.answer-source{white-space:pre-wrap;overflow-wrap:anywhere}
+.answer-body p{margin:0 0 .8em}
+.answer-body strong{font-weight:700;color:#182952}
+.detail .answer-body :is(h1,h2,h3,h4,h5,h6){
+ display:block;line-height:1.55;margin:1.35em 0 .55em;color:#18284a;letter-spacing:0;font-weight:700;font-size:1.04em
+}
+.detail .answer-body :is(h1,h2){font-size:1.18em;border-left:4px solid #6267ea;padding-left:11px}
+.detail .answer-body h1{font-size:1.32em}
+.detail .answer-body h3{font-size:1.1em}
+.answer-body :is(ul,ol){margin:.45em 0 1em;padding-inline-start:1.55em}
+.answer-body li{margin:.32em 0;padding-left:.15em}
+.answer-body li::marker{color:#575dc8;font-weight:650}
+.answer-body li :is(ul,ol,p){margin:.28em 0}
+.answer-body blockquote{background:#f5f7fd;border-left:3px solid #b2bbeb;padding:.65em 1em;margin:1em 0;color:#3d4b6a}
+.answer-body hr{border:none;border-top:1px solid #e4e8ef;margin:1.5em 0}
+.answer-body code{background:#f0f3fa;color:#394586;padding:2px 5px;border-radius:5px;font: .9em/1.65 Consolas,monospace}
+.answer-body .math-literal{white-space:pre-wrap;color:#824b1e;background:#fff7ea}
+.detail .answer-body pre{background:#19233b;color:#eff2ff;white-space:pre;overflow:auto;border-radius:10px;margin:1em 0;padding:16px;max-width:100%;max-height:none;tab-size:4;line-height:1.6}
+.answer-body pre code{color:inherit;background:transparent;padding:0;font-size:14px}
+.answer-body .katex{font-size:1.12em;letter-spacing:normal;overflow-wrap:normal;color:#172849}
+.answer-body .math-in-text{display:inline-block;vertical-align:middle;line-height:1.5;max-width:100%;overflow-x:auto;overflow-y:hidden;padding:.12em .06em;margin:-.12em 0;scrollbar-width:thin}
+.answer-body .math-panel{display:block;max-width:100%;background:#f6f8fe;border-radius:10px;margin:.8em 0;overflow:auto;padding:12px 16px;scrollbar-width:thin}
+.answer-body .katex-display{width:max-content;min-width:100%;margin:.3em 0;font-size:1.07em}
+.answer-table{overflow:auto;max-width:100%;border:1px solid #dce3f1;border-radius:10px;margin:1em 0}
+.answer-table table{border-collapse:collapse;width:100%;text-align:left;font-size:.94em}
+.answer-table :is(th,td){min-width:7em;padding:.48em .9em;vertical-align:top;border-bottom:1px solid #e5eaf6}
+.answer-table th{background:#f3f5fc}
+.answer-table tbody tr:last-child td{border-bottom:none}
+.detail .answer-body>:first-child{margin-top:0}
+.detail .answer-body>:last-child,.answer-body blockquote>:last-child{margin-bottom:0}
+.detail .answer .answer-refs{padding:14px var(--pad);margin:0;border-top:1px solid #e9edf6}
+@media(max-width:770px){
+ .answer-body{font-size:15px;line-height:1.82;padding-block:16px 20px}
+ .response-info{gap:5px}
+ .response-info .response-version{display:none}
+ .response-bar{padding:9px 12px;gap:3px}
+ .response-tools button{font-size:12px;padding:4px 5px}
+ .answer-body .math-panel{padding:10px}
+ .detail .answer-body :is(h1,h2){font-size:1.13em}
+}

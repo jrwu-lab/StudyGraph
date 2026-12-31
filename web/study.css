@@ -1,0 +1,75 @@
+/* Center the document and give the map its own pan/zoom viewport. */
+.desk{grid-template-columns:minmax(0,1fr) clamp(332px,26.5vw,444px);background:white}
+.desk.solo{grid-template-columns:minmax(0,1fr)}
+.desk .detail{min-width:0;padding:clamp(19px,2.1vw,38px);border:0;scrollbar-gutter:stable}
+.focus,.home{max-width:970px;margin:0 auto;min-width:0;display:grid;grid-template-columns:minmax(0,1fr);gap:17px}
+.focus h1{font-size:clamp(20px,1.65vw,29px);line-height:1.45;letter-spacing:-.5px}
+.focus h3{display:flex;align-items:center;gap:8px;font-size:16px}
+.focus .crumb{font-size:13px;color:#656d89}
+.crumb+.row{flex:none}.focus .tools{gap:9px;margin:0 0 2px}
+.focus .tools button{padding:7px 11px}
+.labels:empty{display:none}.labels button{font-weight:500;font-size:13px}
+.focus .labels{margin-top:-6px}
+.focus .sourceBox,.focus .solution{border:1px solid #dfe5ee;border-radius:15px;padding:18px 20px;background:white;box-shadow:0 3px 14px #223a6305}
+.sourceBox .between{gap:8px;margin-bottom:12px}
+.sourceBox .between h3{flex-shrink:0}
+.sourceBox .between h3:before{content:'';width:4px;height:17px;border-radius:4px;background:#595cf1}
+.sourceBox .between small{text-align:right}.sourceBox .text{font-size:16px}
+.focus figure{margin:0;min-width:0}
+.focus figure+figure{border-top:1px solid #e9edf5;margin-top:12px;padding-top:12px}
+.focus .photoBtn{border:0;background:#fff;border-radius:5px;display:block;margin:0;width:100%;position:relative}
+.focus .photoBtn img{display:block;min-height:0;width:100%;max-height:none}
+.focus .photoBtn:hover{box-shadow:0 0 0 2px #ccd2ff}
+.focus .solution{padding:0;overflow:hidden}
+.focus .solution summary{padding:15px 20px;background:#f7f9ff;color:#343e73;font-size:15px;font-weight:600}
+.solution summary small{font-weight:400;margin-left:10px}.solution>div{padding:16px 20px}.solution[open] summary{border-bottom:1px solid #e8ebf6}
+.solution summary::after{content:'展开';font-size:12px;float:right;color:#5257d6}.solution[open] summary::after{content:'收起'}
+.focus .why{margin:0}.raw summary{color:#656e89;font-size:13px}.raw pre{white-space:pre-wrap}
+.focus .printed{margin:15px 0 0;font-size:15px;padding-top:12px;border-top:1px solid #e9ecf3}
+.focus #note{border-top:1px solid var(--line);padding-top:21px}.focus #note textarea{min-height:106px}
+.suggest{padding:13px 16px;background:#fffbf1;border:1px solid #f2e3c3;border-radius:12px;display:flex;align-items:center;justify-content:space-between;gap:10px;color:#855321;font-size:13px}
+.suggest p{margin-top:4px;line-height:1.6}.suggest .row{flex-shrink:0}
+.guide{border-left:1px solid #e6eaf2;background:#f7f9fd;display:flex;flex-direction:column;min-height:0;min-width:0;overflow:auto}
+.mapbox{background:radial-gradient(#d6ddee .9px,transparent 1px) center/17px 17px,#f8faff;flex:none;border-bottom:1px solid #e4e9f2}
+.mapbar,.mapfoot{padding:10px 16px;gap:4px}
+.mapbar{padding-top:15px}.mapbar b{font-size:15px;display:flex;align-items:center;gap:8px}
+.mapbar b .ico{color:#565bde}
+.map{height:clamp(265px,37vh,400px);isolation:isolate;position:relative;overflow:hidden;cursor:grab;touch-action:none;user-select:none}
+.map.moving,.map.moving *{cursor:grabbing}
+.world{position:absolute;transform-origin:0 0;left:0;top:0;width:360px;height:340px}
+.wires{position:absolute;overflow:visible;pointer-events:none}
+.wires line{stroke:#adbae1;stroke-width:1.6}
+.point{position:absolute;transform:translate(-50%,-50%);display:grid;gap:3px;max-width:148px;width:max-content;padding:10px 13px;text-align:center;border:1px solid #c7cdfb;color:#4850bd;background:#f1f3ff;border-radius:14px;line-height:1.45;box-shadow:0 4px 10px #233d6609;cursor:grab;word-break:break-word;font-size:14px}
+.point small{color:inherit;font-size:11px;opacity:.9}.point b{font-weight:550}.point.term{max-width:130px}
+.point.item{background:#ecfaf6;border-color:#b2e4d6;color:#13705c}
+.point.paper{background:#fff7e9;border-color:#f4d4a7;color:#905320;max-width:132px}
+.point.personal{background:#fff2f6;color:#a54163;border-color:#f4bfd0}
+.point.center{font-size:16px;background:linear-gradient(130deg,#686ffc,#4246d4);color:white;border-color:#6771eb;padding:13px 17px;box-shadow:0 0 0 6px #646af112,0 5px 16px #484eca24;max-width:155px}
+.point:hover{box-shadow:0 0 0 4px #c1cafe55;z-index:2}
+.mapfoot>div{display:flex;align-items:center;background:white;border:1px solid #dde3f2;border-radius:8px}
+.mapfoot button,.mapbar button{padding:4px 7px;font-size:16px}.mapbar button{background:white;border:1px solid #dde3f2}
+.mapfoot small{font-size:11.5px}.mapfoot .level{font-size:11px;min-width:35px;text-align:center}.mapfoot .ico{width:15px}
+.mapbox.expanded{position:fixed;inset:4vh 5vw;z-index:15;display:flex;flex-direction:column;border-radius:18px;box-shadow:0 0 0 100vw #111b4150}
+.expanded .map{flex:1}
+.matches{flex:1;min-height:190px;padding:16px;overflow:auto}
+.matches h3{font-size:15px}.matches .between{margin-bottom:7px}
+.matchrow{display:grid;justify-content:stretch;gap:6px;width:100%;border:1px solid #e2e7f1;border-radius:12px;padding:13px 15px;background:#fff;word-break:break-word;margin-bottom:9px}
+.matchrow b{font-size:14px;font-weight:550}.matchrow small{display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.matchrow.selected{border-color:#979ff6;background:#f1f3ff;box-shadow:inset 3px 0 #5e64ea;color:#363eaf}
+.matchrow:hover{background:#eef1ff}.matchrow .badge{font-size:11px;padding:2px 6px}.amber{color:#995909;background:#fff0d1}
+.home .matchrow{margin:0}.desk .home{gap:10px}.home .actions{margin:8px 0 12px}
+@media(max-width:1150px){.desk{grid-template-columns:minmax(0,1fr) 312px}.mapfoot{padding:10px 9px}.mapfoot small{font-size:11px}.focus .sourceBox,.solution>div{padding:12px}.focus .tools{gap:5px}.focus .tools button{padding:6px 9px}}
+@media(max-width:770px){.desk{display:flex;flex-direction:column;height:auto;overflow:visible}.desk .detail{padding:18px 15px;overflow:visible}.guide{border:0;overflow:visible}.matches{max-height:440px}.map{height:340px}.mapfoot{padding:10px 15px}.focus{gap:13px}.focus .tools{gap:6px}.tools .ico{width:15px}.focus .tools button{padding:6px 8px;font-size:12px}.focus .solution summary{padding:12px;font-size:14px}.suggest{flex-wrap:wrap}.focus .crumb{font-size:12px}.sourceBox .between small{font-size:11px}.mapbox.expanded{inset:3vh 2vw}.focus h1{font-size:20px}.focus .labels button{font-size:12px}}
+.map .point{padding:7px 9px;gap:1px;font-size:13px;max-width:130px;line-height:1.34}
+.map .point.center{font-size:15px;padding:10px 14px;max-width:154px}
+.map .point.item{width:150px;max-width:150px}
+.map .point b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+.map .point.paper b,.map .point.center b{-webkit-line-clamp:1}
+.map .point.term,.map .point.paper{max-width:119px}
+.focus .photoBtn:hover{box-shadow:none;outline:1px solid #e4e8fe}
+.focus .photoBtn.slice img{max-width:none}
+dialog.photo img{cursor:zoom-in}dialog.photo img.large{max-width:none;cursor:zoom-out;width:max(1100px,130%)}
+dialog.photo .between{z-index:1}
+.home .introline{display:flex;flex-wrap:wrap;gap:10px;margin:4px 0 8px}
+.introline button{border:1px solid #e0e5f5;background:#f7f9ff;color:#4758bc}
+.desk.solo .home .actions{margin:0}
